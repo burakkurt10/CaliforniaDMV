@@ -26,7 +26,14 @@ This project was built from the ground up using modern iOS development principle
 * **Accessibility:** AVFoundation (Text synthesis)
 
 ## 📸 Screenshots
-*(Coming soon - Screenshots will be added once the App Store listing is officially live!)*
+<img width="1290" height="2796" alt="Simulator Screenshot - iPhone 15 Pro Max - 2026-03-16 at 14 53 27" src="https://github.com/user-attachments/assets/794b5cca-90ec-42dc-8631-719081531645" />
+
+
+
+
+
+
+
 
 ## 👨‍💻 Developer
 Designed, architected, and managed independently by [Burak Kurt](https://github.com/burakkurt10).
