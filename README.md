@@ -26,13 +26,11 @@ This project was built from the ground up using modern iOS development principle
 * **Accessibility:** AVFoundation (Text synthesis)
 
 ## 📸 Screenshots
-<img width="1290" height="2796" alt="Simulator Screenshot - iPhone 15 Pro Max - 2026-03-16 at 14 53 27" src="https://github.com/user-attachments/assets/794b5cca-90ec-42dc-8631-719081531645" />
-
-
-
-
-
-
+<img width="250" alt="Simulator Screenshot - iPhone 15 Pro Max - 2026-03-16 at 14 53 27" src="https://github.com/user-attachments/assets/794b5cca-90ec-42dc-8631-719081531645" />
+<img width="250" alt="Simulator Screenshot - iPhone 15 Pro Max - 2026-03-16 at 14 58 05" src="https://github.com/user-attachments/assets/bcb0afca-13cf-4e91-89fb-385edf63ffad" />
+<img width="250" alt="Simulator Screenshot - iPhone 15 Pro Max - 2026-03-16 at 14 56 39" src="https://github.com/user-attachments/assets/3e7260b7-60be-430f-ac7d-0cbb7482aab3" />
+<img width="250" alt="Simulator Screenshot - iPhone 15 Pro Max - 2026-03-16 at 14 55 03" src="https://github.com/user-attachments/assets/6723e4a6-79d1-4967-ba8d-b72b56c77ced" />
+<img width="250" alt="Simulator Screenshot - iPhone 15 Pro Max - 2026-03-16 at 14 56 00" src="https://github.com/user-attachments/assets/6ade4de2-62d7-4c94-acbc-db5c5826c3db" />
 
 
 ## 👨‍💻 Developer
